@@ -1,6 +1,24 @@
-# PrintBench
+<p align="center">
+  <img src="https://github.com/PrintBench/printbench/blob/main/screenshots/logo.svg" width="112" alt="PrintBench logo">
+</p>
 
-**Your 3D printing workspace.**
+<h1 align="center">PrintBench</h1>
+
+<p align="center">
+  Your 3D printing workspace.<br>
+  A self-hosted library for the STL, 3MF, OBJ and PLY files you already have.
+</p>
+
+<p align="center">
+  <a href="https://github.com/PrintBench/printbench/releases/latest"><img src="https://img.shields.io/github/v/release/PrintBench/printbench?label=version&style=flat-square"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square"></a>
+  <img src="https://img.shields.io/badge/runs_on-Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/needs-Postgres_only-336791?style=flat-square&logo=postgresql&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/6xwqYj4Rh"><img src="https://github.com/PrintBench/printbench/blob/main/.github/assets/discord.svg"></a>
+</p>
 
 PrintBench is a self-hosted web app for managing and finding your 3D print
 files (STL, 3MF, OBJ and PLY), and for keeping track of what you have actually
