@@ -20,6 +20,10 @@
   <a href="https://discord.gg/6xwqYj4Rh"><img src="https://github.com/PrintBench/printbench/blob/main/.github/assets/discord.svg"></a>
 </p>
 
+<p align="center">
+<a href="https://www.producthunt.com/products/printbench?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-printbench" target="_blank" rel="noopener noreferrer"><img alt="PrintBench - Turn your 3D print folders into a searchable library | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1370182&amp;theme=neutral&amp;t=1797623341582"></a>
+</p>
+
 PrintBench is a self-hosted web app for managing and finding your 3D print
 files (STL, 3MF, OBJ and PLY), and for keeping track of what you have actually
 printed.
